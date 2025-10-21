@@ -90,7 +90,7 @@
   "navbar": {
     "links": [
       {
-        "label": "Support",
+        "label": "Support", 
         "href": "mailto:hi@mintlify.com"
       }
     ],
